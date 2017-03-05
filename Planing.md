@@ -10,3 +10,14 @@ Steps:
 4. Start Working and testing each step.
 
 [Risk Management](https://drive.google.com/open?id=0Bz3B_qTopobVTXE1MXJaamRwQTQ)
+
+The project is planned to built in JavaScript - web application.
+
+The product is explosive with a free cloud service (like heroku).
+
+We plan to share our project in GitHub and work synchronized with that tool.
+
+The code will be written in a predefined format which was agreed by team members.
+
+
+
