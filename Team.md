@@ -1,5 +1,5 @@
 Team members:
-Nir Cohen, Tal Yehoshua, Eddie Lavian, Netanel Morali.
+###[Nir Cohen](https://github.com/Nir-Cohen), Tal Yehoshua, Eddie Lavian, Netanel Morali.
 
 Differences:
 All of us three-year students, friends from first year.
