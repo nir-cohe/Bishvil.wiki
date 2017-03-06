@@ -1,13 +1,13 @@
 ## Team Members
 <a href="https://github.com/https://github.com/Nir-Cohen/Bishvil">
 <img src="https://avatars2.githubusercontent.com/u/26038473?v=3&s=460" alt="Nir Cohen" width="100" height="100">
-<a href="https://github.com/douglascrockford">
+<a href="https://github.com/Nir-Cohen">
 <img src="https://avatars2.githubusercontent.com/u/26038435?v=3&s=460" alt="Netanel Morli" width="100" height="100">
-<a href="https://github.com/jeresig">
+<a href="https://github.com/netanelm54">
 <img src="https://avatars0.githubusercontent.com/u/26079767?v=3&s=460" alt="Tal Yehushoua" width="100" height="100">
-<a href="https://github.com/schacon">
+<a href="https://github.com/TalYehoshua">
 <img src="https://avatars3.githubusercontent.com/u/26080528?v=3&s=460" alt="Eddie Lavian" width="100" height="100">
-<a href="https://github.com/jlord">
+<a href="https://github.com/EddieLavian">
 <img src="https://avatars2.githubusercontent.com/u/1305617?v=3&s=400" alt="Roi Sheni" width="100" height="100"><sup>1</sup>
 
 ## Team Diversity
