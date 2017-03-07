@@ -15,7 +15,7 @@ We are 5 friends from the beginning of the school year, each of us specializes i
 
 ## Team Values
 
-0. C++,C,Java
+0. C++,C,Java,SQL
 0. HTML5, CSS, JavaScript
 0. Linux,Windows
 
