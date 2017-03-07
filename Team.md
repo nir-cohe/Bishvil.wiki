@@ -7,8 +7,8 @@
 <img src="https://avatars0.githubusercontent.com/u/26079767?v=3&s=460" alt="Tal Yehushoua" width="100" height="100">
 <a href="https://github.com/EddieLavian">
 <img src="https://avatars3.githubusercontent.com/u/26080528?v=3&s=460" alt="Eddie Lavian" width="100" height="100">
-<a href="https://github.com/EddieLavian">
-<img src="https://avatars2.githubusercontent.com/u/1305617?v=3&s=400" alt="Roi Sheni" width="100" height="100"><sup>1</sup>
+<a href="https://github.com/roysha1">
+<img src="https://avatars3.githubusercontent.com/u/20388120?v=3&u=26082bc619a67cb8f41f7cc63aa23f1410e41360&s=400" alt="Roy Shani" width="100" height="100"><sup>1</sup>
 
 ## Team Diversity
 We are 5 friends from the beginning of the school year, each of us specializes in a different programming language, our average age is 26
