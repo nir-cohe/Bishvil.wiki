@@ -14,7 +14,9 @@
 Our team includes five students, four of whom come from Jerusalem and one from the North. Each student comes from a different neighborhood in Jerusalem, some of us childhood friends, and some of us were acquainted during our academic studies. We have a combination of religious and non-religious people, the age range is 25-28, each team member specializes in another programming language.
 
 ## Team Values
+
 Our group is divided into two sides:
+
 0. Nir and Roi mainly specialize in server side programming: C++,C,Java,SQL
 0. Netanel, Tal and Eddie mainly specialize in client side programming HTML5, CSS, JavaScript
 0. All of us know to use the next operations systems Linux,Windows
