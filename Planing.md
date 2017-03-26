@@ -14,8 +14,8 @@ Upload after the meeting with Bishvil organization.
 
 ###Remarks
 - We are planing to work in [Agile software development](https://en.wikipedia.org/wiki/Agile_software_development)
-- The project is planned to built in JavaScript - web application.
-- The product is explosive with a free cloud service (like heroku).
+- The project is planned to built in TypeScript with Angular2 program - web application.
+- The product is explosive with a free cloud service, we choosed to work with FireBase @ google.
 - We plan to share our project in GitHub and work synchronized with that tool.
 - The code will be written in a predefined format which was agreed by team members.
 
