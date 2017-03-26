@@ -11,7 +11,7 @@
 <img src="https://avatars3.githubusercontent.com/u/20388120?v=3&u=26082bc619a67cb8f41f7cc63aa23f1410e41360&s=400" alt="Roy Shani" width="100" height="100"><sup>1</sup>
 
 ## Team Diversity
-Our team includes five students, four of whom come from Jerusalem and one from the North. Each student comes from a different neighborhood in Jerusalem, some of us childhood friends, and some of us were acquainted during our academic studies. We have a combination of religious and non-religious people, the age range is 25-28.
+Our team includes five students, four of whom come from Jerusalem and one from the North. Each student comes from a different neighborhood in Jerusalem, some of us childhood friends, and some of us were acquainted during our academic studies. We have a combination of religious and non-religious people, the age range is 25-28, each team member specializes in another programming language.
 
 ## Team Values
 
