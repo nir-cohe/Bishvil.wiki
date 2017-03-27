@@ -1,6 +1,9 @@
-###Process
+**Project Inception / Planning Page**
+
+This document serves us as a documentation, and a guideline to the implementation of our product, and supply a snapshot of the intended system from multiple points of view.    
 In this project, our team are planing to build a mini social-network web application for the lone girls.
 The application help to the girls in many issues (communication, night culture, accessories donation).
+
 
 ###Steps
 - First planing with the organization.
@@ -8,7 +11,26 @@ The application help to the girls in many issues (communication, night culture, 
 - Division of labor between team members.
 - Start Working and testing each step.
 
+
+
+### Risk Management
+
+| * | Risk  | Severity | Probability | Risk prevention | Response |
+|---| ----- | -------- | ----------- | --------------- |--------- |    
+|1|Dissatisfaction of the costumer  |  2   |    1     |  Working in collaboration with the costumer according to what he needs from the software.      |    Modification until certain level                  |
+|2| Invalid user details | 1  | 1  | Strict user authentication  | User will be forced to create a valid user account  | 
+|3| Unstable Web Service | 3 | 2  | Testing our code frequently | Constantly aware, always  |
+|4| integrating small parts problems| 3 | 3 | will set meetings of the team members to assess the progress of the project 
+|5| Lack of time for complete missions | 3 | 3  | Split the work between the members |   |
+<hr\>
+
+
+
+###Process
+In this project, our team are planing to build a mini social-network web application for the lone girls.
+The application help to the girls in many issues (communication, night culture, accessories donation).
 ###[Risk Management](https://drive.google.com/open?id=0Bz3B_qTopobVTXE1MXJaamRwQTQ)
+
 ###Initial Planning
 Upload after the meeting with Bishvil organization.
 
