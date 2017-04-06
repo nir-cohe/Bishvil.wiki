@@ -30,21 +30,17 @@ Put link like in html
 
 #### Website:
 
-The website based on wordpress, therefore it is based on wordpress database. All pages, content and any kind of data in website will be stored in Azrieli College wordpress database.
+The application is a web application, which means that all information displayed is compatible with any type of device, tablet, cell phone of any kind, all the information found on the site such as the message store, requests and users is stored in the database in firebaseThe application is a web application, which means that all information displayed is compatible with any type of device, tablet, cell phone of any kind, all the information found on the site such as the message store, requests and users is stored in the database in firebase
 
 #### Plugin:
 
-The information about the activities, as well the system structure and objects - will be stored in a database placed at the organization’s server(Azrieli College).Therefore, further maintenance and management will be in their hands.   
+The information about the activities, as well the system structure and objects - will be stored in a database placed at the organization’s server(firebase@google).Therefore, further maintenance and management will be in their hands.   
 
 ## Non-functional Requirements
 
-* All system’s components are based on wordpress, as required.
+* All system’s components are based on angular2, as required.
 
-* Wordpress CMS provides simple management interface which does not require any knowledge in software development or programming languages.
-
-* The plugin is also based on wordpress. It is installed by using wordpress plugin installation manager.
-
-* Wordpress supports mobile compatibility as default, therefore it will be also responsive.
+* AngularFire2 provides simple management interface which does not require any knowledge in software development or programming languages.
 
 
 ## Initial Test Plan
@@ -53,11 +49,10 @@ The information about the activities, as well the system structure and objects -
 
 * installation test.
 * Trivial functionality testing:
- * Add a new room
- * Create schedule system with constraints.
- * make a reservation.
- * delete/edit rooms.
- * remove reservation.
+ * Add a new user
+ * connect to database.
+ * make a reservation/requests.
+ * create/delete/edit chats
 
 #### Website Test Plan:
 
