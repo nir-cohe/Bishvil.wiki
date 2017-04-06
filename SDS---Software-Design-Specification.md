@@ -12,7 +12,7 @@ Diagrams attached to this document for providing explanation of our plugin desig
 |1| Add new requests| All types of users (contributor, service provider, administrator) can open requests from the four main types decided in the initial development | Critical |
 |2| register and login system | Registration system in a database (currently firebase) in order for all user details to be registered in a protected location. | Critical |
 |3| Chat  | Service girls will be able to correspond to each other in a room that we set up to give solutions to each other | Critical |
-|4| Information Station | An area on the main page where management notices will appear  | Critical |
+|4| Information Station | An area on the main page where management notices will appear  | Low|
 
 
 
@@ -20,11 +20,11 @@ Diagrams attached to this document for providing explanation of our plugin desig
 
 ### Deployment Diagrams
 
-<img src="https://github.com/flashxyz/RemindYou/blob/master/UML%20Diagrams/Deployment%20Diagram%20UML.png?raw=true" alt="Deployment diagram" width="900" height="220">
+Put link like in html
 
 ### Class Diagram 
 
-<img src="https://github.com/flashxyz/RemindYou/blob/master/UML%20Diagrams/MainUML%20Diagram.png?raw=true" alt="Class diagram" width="900" height="400">
+Put link like in html
 
 ## Persistence
 
