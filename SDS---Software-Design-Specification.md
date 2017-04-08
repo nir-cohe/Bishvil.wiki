@@ -14,6 +14,7 @@ Diagrams attached to this document for providing explanation of our plugin desig
 |3| Chat  | Service girls will be able to correspond to each other in a room that we set up to give solutions to each other | Critical |
 |4| Information Station | An area on the main page where management notices will appear  | Low|
 
+[Risk Management](https://github.com/Nir-Cohen/Bishvil/wiki/Planing)
 
 
 ## UML Diagrams
