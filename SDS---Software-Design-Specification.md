@@ -46,18 +46,15 @@ The information about the activities, as well the system structure and objects -
 
 ## Initial Test Plan
 
-#### Plugin Test Plan:
+#### Test Plan:
 
-* installation test.
+* Test the database by trying to save a lot of information and see how we maintain it effectively.
 * Trivial functionality testing:
- * Add a new user
- * connect to database.
- * make a reservation/requests.
- * create/delete/edit chats
-
-#### Website Test Plan:
-
-* check website's compatibility with the plugin.
+ * Check how to sign up with Google and Facebook
+ * Control database
+ * create/delete/edit requests.
+ * try to do some functions dynamic.
+ * dont forget doing all with boostrap!.
 
 
 ## SDS Review Summary
