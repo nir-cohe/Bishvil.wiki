@@ -21,7 +21,7 @@ Our group is divided into two sides:
 0. Netanel, Tal and Eddie mainly specialize in client side programming HTML5, CSS, JavaScript
 0. All of us know to use the next operations systems Linux,Windows
 
-##Our Client
+## Our Client
 
 Bishvil -Social Organization
 
@@ -31,4 +31,9 @@ Bishvil -Social Organization
 We discuss development at our [gitter channel](https://gitter.im/jce-il/Bishvil-Crew)
 
 Please post suggestions and bug report as issues. 
+
+
+>Copyright (c) 2017 Roy Shani, Nir Cohen, Tal Yehushoua, Netanel Morli, Eddie Lavian
+>
+>
 
