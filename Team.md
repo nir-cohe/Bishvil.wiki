@@ -21,6 +21,12 @@ Our group is divided into two sides:
 0. Netanel, Tal and Eddie mainly specialize in client side programming HTML5, CSS, JavaScript
 0. All of us know to use the next operations systems Linux,Windows
 
+##Our Client
+
+Bishvil -Social Organization
+
+
+
 ## Team Communication
 We discuss development at our [gitter channel](https://gitter.im/jce-il/Bishvil-Crew)
 
