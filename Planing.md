@@ -12,7 +12,7 @@ The application help to the girls in many issues (communication, night culture, 
 - Start Working and testing each step.
 
 ### Development  Framework
-[Angular2](https://angular.io/)
+[Angular2](https://angular.io/)<br/>
 [AngularFire](https://github.com/angular/angularfire2)
 
 
