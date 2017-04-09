@@ -23,7 +23,7 @@ Our group is divided into two sides:
 
 ## Our Client
 
-[Bishvil](http://http://bishvil.org/he/) -Social Organization
+[Bishvil](http://bishvil.org/he/) -Social Organization
 
 
 
