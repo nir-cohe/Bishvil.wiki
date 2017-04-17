@@ -27,12 +27,10 @@ The application help to the girls in many issues (communication, night culture, 
 
 | * | Risk  | Severity | Probability | Risk prevention | Response |
 |---| ----- | -------- | ----------- | --------------- |--------- |    
-|1| Times  |  4   |    0.8     |  In this project, time is a very significant factor We have only a single semester to complete the project without Option to extend.|    ***********************                 |
-|2| Change Requirements client | 2  | 0.7  | The client wants a general application but is not exactly aware of why
-He wants the app to contain and so can be created a lot New requirements and changes in project time  |   | 
-|3| Unstable Web Service | 3 | 2  | Testing our code frequently | Constantly aware, always  |
-|4| integrating small parts problems| 3 | 3 | will set meetings of the team members to assess the progress of the project 
-|5| Lack of time for complete missions | 3 | 3  | Split the work between the members |   |
+|1| Times  |  4   |    0.8     |  In this project, time is a very significant factor We have only a single semester to complete the project without Option to extend.| We will make a division of time and division of tasks among the team members so that we reduce the chances of failure Punctuality. In addition, we will review the development process throughout the project.|
+|2| Change Requirements client | 2  | 0.7  | The client wants a general application but is not exactly aware of why He wants the app to contain and so can be created a lot New requirements and changes in project time  | We will try in a meeting with the customer to understand as much as possible the properties he wants That the app will contain and we will help it to think by presenting our ideas if the client wishes to add Things that we can not add (within the timeframe) we will update him that we can not meet this requirement.  | 
+|3| professionalism The staff | 5 | 0.9  | This is the first time we are dealing with a fine project Such size and our experience is relatively low in the field We are aware that a number of difficulties will arise during the project | We will have to learn hard and work together and be assisted by professional and experienced people.  |
+
 
 
 
