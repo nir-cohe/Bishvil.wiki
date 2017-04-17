@@ -21,13 +21,15 @@ The application help to the girls in many issues (communication, night culture, 
 ### Development  Framework
 [Angular2](https://angular.io/)<br/>
 [AngularFire](https://github.com/angular/angularfire2)<br/>
-[FireBase] (https://firebase.google.com/)
+[FireBase](https://firebase.google.com/)
 
 ### Risk Management
 
 | * | Risk  | Severity | Probability | Risk prevention | Response |
 |---| ----- | -------- | ----------- | --------------- |--------- |    
-|1|Dissatisfaction of the costumer  |  2   |    1     |  Working in collaboration with the costumer according to what he needs from the software.      |    Modification until certain level                  |
+|1| Times  |  4   |    0.8     |  In this project, time is a very significant factor
+We have only a single semester to complete the project without
+Option to extend.      |    ***********************                 |
 |2| Invalid user details | 1  | 1  | Strict user authentication  | User will be forced to create a valid user account  | 
 |3| Unstable Web Service | 3 | 2  | Testing our code frequently | Constantly aware, always  |
 |4| integrating small parts problems| 3 | 3 | will set meetings of the team members to assess the progress of the project 
