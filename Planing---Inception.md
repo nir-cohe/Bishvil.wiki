@@ -20,7 +20,7 @@ The application help to the girls in many issues (communication, night culture, 
 
 ### Development  Framework
 [Angular2](https://angular.io/)<br/>
-[AngularFire](https://github.com/angular/angularfire2)
+[AngularFire](https://github.com/angular/angularfire2)<br/>
 [FireBase] (https://firebase.google.com/)
 
 ### Risk Management
