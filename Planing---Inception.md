@@ -31,14 +31,12 @@ The application help to the girls in many issues (communication, night culture, 
 |2| Change Requirements client | 2  | 0.7  | The client wants a general application but is not exactly aware of why He wants the app to contain and so can be created a lot New requirements and changes in project time  | We will try in a meeting with the customer to understand as much as possible the properties he wants That the app will contain and we will help it to think by presenting our ideas if the client wishes to add Things that we can not add (within the timeframe) we will update him that we can not meet this requirement.  | 
 |3| professionalism The staff | 5 | 0.9  | This is the first time we are dealing with a fine project Such size and our experience is relatively low in the field We are aware that a number of difficulties will arise during the project | We will have to learn hard and work together and be assisted by professional and experienced people.  |
 
-
-
-
+### [Risk Management - PDF Hebrew](https://drive.google.com/open?id=0Bz3B_qTopobVTXE1MXJaamRwQTQ)
 
 ### Process
 In this project, our team are planing to build a mini social-network web application for the lone girls.
 The application help to the girls in many issues (communication, night culture, accessories donation).
-### [Risk Management](https://drive.google.com/open?id=0Bz3B_qTopobVTXE1MXJaamRwQTQ)
+
 
 ### Initial Planning
 Upload after the meeting with Bishvil organization.
