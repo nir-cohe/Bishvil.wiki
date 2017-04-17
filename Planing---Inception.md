@@ -28,7 +28,8 @@ The application help to the girls in many issues (communication, night culture, 
 | * | Risk  | Severity | Probability | Risk prevention | Response |
 |---| ----- | -------- | ----------- | --------------- |--------- |    
 |1| Times  |  4   |    0.8     |  In this project, time is a very significant factor We have only a single semester to complete the project without Option to extend.|    ***********************                 |
-|2| Invalid user details | 1  | 1  | Strict user authentication  | User will be forced to create a valid user account  | 
+|2| Change Requirements client | 2  | 0.7  | The client wants a general application but is not exactly aware of why
+He wants the app to contain and so can be created a lot New requirements and changes in project time  |   | 
 |3| Unstable Web Service | 3 | 2  | Testing our code frequently | Constantly aware, always  |
 |4| integrating small parts problems| 3 | 3 | will set meetings of the team members to assess the progress of the project 
 |5| Lack of time for complete missions | 3 | 3  | Split the work between the members |   |
