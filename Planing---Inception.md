@@ -11,10 +11,17 @@ The application help to the girls in many issues (communication, night culture, 
 - Division of labor between team members.
 - Start Working and testing each step.
 
+### General list of product features:
+* Login & Register system.
+* Add/Edit/Delete topics.  
+* Special design (Working with a designer) 
+* Admin control system.
+* User Profile    
+
 ### Development  Framework
 [Angular2](https://angular.io/)<br/>
 [AngularFire](https://github.com/angular/angularfire2)
-
+[FireBase] (https://firebase.google.com/)
 
 ### Risk Management
 
