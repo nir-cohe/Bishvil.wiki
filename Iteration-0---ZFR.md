@@ -10,6 +10,12 @@
 
 ***
 
+# Set Iterations and Dates
+
+We defined important issues and milestones to be finish till deadline that we set up.
+We marked the different issues with labels.
+
+
 
 
 
