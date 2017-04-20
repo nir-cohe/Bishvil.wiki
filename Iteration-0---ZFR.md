@@ -1,8 +1,12 @@
 ###  **Zero Feature Release**
 ***
-* Product Backlog
 * Prototype
-* Iteration Conclusion
-* Iteration 1 Planning
+* Set Iterations and Dates
+* Set goals
+* Set expectations
 
 ***
+[prototype](https://test-f29de.firebaseapp.com/login)
+
+
+
