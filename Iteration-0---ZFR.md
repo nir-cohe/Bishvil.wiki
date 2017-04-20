@@ -37,7 +37,8 @@ In this document we wrote the expectations that help us to be on time.
 
 # Planning to iteration 1 - Minimum Viable Product
 
-[iteration 1](https://github.com/Nir-Cohen/Bishvil/wiki/Iteration-1)
+[Iteration 1](https://github.com/Nir-Cohen/Bishvil/wiki/Iteration-1)
+
 In iteration 1 we set up the goals:
 * To complete PROFILES pages. 
 * To complete CHAT page. 
