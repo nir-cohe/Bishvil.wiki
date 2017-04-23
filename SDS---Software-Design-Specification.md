@@ -20,8 +20,8 @@ Diagrams attached to this document for providing explanation of our plugin desig
 ## UML Diagrams
 
 ### Deployment Diagrams
-
 <img src="https://github.com/Nir-Cohen/Bishvil/blob/master/depDiag.png">
+
 ### Class Diagram 
 
 Put link like in html
