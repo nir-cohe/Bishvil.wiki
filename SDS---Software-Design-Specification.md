@@ -21,8 +21,7 @@ Diagrams attached to this document for providing explanation of our plugin desig
 
 ### Deployment Diagrams
 
-(./depDiag.png)
-
+<img src="./depDiag.png" width="100" height="100">
 ### Class Diagram 
 
 Put link like in html
