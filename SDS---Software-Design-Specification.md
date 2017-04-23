@@ -23,7 +23,7 @@ Diagrams attached to this document for providing explanation of our plugin desig
 <img src="https://github.com/Nir-Cohen/Bishvil/blob/master/depDiag.png">
 
 ### Pages/ Components Diagram 
-<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/pageDiag.png>
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/pageDiag.png">
 
 
 ## Persistence
