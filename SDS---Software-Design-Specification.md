@@ -22,9 +22,9 @@ Diagrams attached to this document for providing explanation of our plugin desig
 ### Deployment Diagrams
 <img src="https://github.com/Nir-Cohen/Bishvil/blob/master/depDiag.png">
 
-### Class Diagram 
+### Pages/ Components Diagram 
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/pageDiag.png>
 
-Put link like in html
 
 ## Persistence
 
