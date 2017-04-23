@@ -21,7 +21,7 @@ Diagrams attached to this document for providing explanation of our plugin desig
 
 ### Deployment Diagrams
 
-(./Deployment Diagrams.png)
+![github project settings](./Deployment Diagrams.png)
 
 ### Class Diagram 
 
