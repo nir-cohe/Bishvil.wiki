@@ -65,6 +65,7 @@ You are granted permissions to the forum or the nightlife area, these privileges
 * **UML**
 
 * **Usage scenarios**
+
 **The main scenario that links all parts of the application is posting in the application forum**
 
 |      | **Object name**  | **Targets**       
@@ -84,5 +85,46 @@ You are granted permissions to the forum or the nightlife area, these privileges
 |13| Extensions (Errors). | Creating different forums in the forum, saving the information that passes through each forum, and trying to bridge the gap Language gaps between service girls. | 
 |14| Alternative scenarios | There will be chat, one area for messaging and messages between different service girls | 
 
+# UserStories
 
+|      | **Story**  | **Description**       
+| ----- | ------------ | ------------------------------ | 
+|US1| New user certificate. | When a user tries to register, they need to identify themselves And approved by administrators. |
+|US2| Login to the site | Service girls will need to sign up for the app to receive Access information, post new ads, and view forums Different. Any app access should be re-established. | 
+|US3| securing | All information related to the build is confidential. Those who do not connect to the system Will not be able to view information about the girls. |
+|US4| See suggestions for other people | We'll show each user a different view so that each user knows what their role is in the app | 
+|US5| Complete a project proposal form | We will present suggestions to the management of the organization in order to give us an idea of ​​how to improve the application at every stage | 
+|US6| Warnings and conclusions | Each team member has the option to offer refreshments for improvement and preservation. Each team member has full access to update each data. | 
 
+## Environmental Requirements
+# Hardware Requirements
+
+There is a requirement for a database that can contain the information about the girls, the users and the forms that the donors fill, in addition there is a demand for a storage server in order to store the images that the users will upload, here too we will use the Firebase service.
+
+# Software Requirements
+
+* The application will be supported by all platforms, such as various Internet browsers and various (advanced)
+* Categorizing information between different user permissions.
+* Accessibility in different languages.
+* Option for different users (manager, volunteer, service girl, donor)
+
+# Additional Requirements Functionality
+
+* We will use a service that firebase gives in order to encode the users names and their personal information
+* The design of the application will be done by the organization's decision, and the organization is considering bringing in a graphic artist
+
+# Additional Requirements Not functionality
+
+* The system will be convenient for the user.
+* The system will have one second response time.
+* The database can accommodate up to 500 service girls (there are currently 300) and up to 1000 general users.
+* The process of connecting to the application and loading data will not exceed 5 seconds. 
+
+# User Interface Prototype
+
+Our product is at an advanced stage of the work in relation to the requirements of the organization. For more details on the work process you can view our wiki and find our progress. You are invited to send us questions according to the information on the group information page
+https://test-f29de.firebaseapp.com/
+
+# The client review
+
+We make sure to meet with the owners of the organization every three weeks, the last time they published a presentation with the updated requirements.
