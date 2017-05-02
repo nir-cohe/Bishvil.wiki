@@ -44,3 +44,10 @@ There are additional extensions that are not central: such as the current messag
 There is a need on the part of the client that the application be reliable and have information security, that is, the information about the service girls
 Will be confidential. On the other hand, there will be information relevant to both sides, both for building the service and for donors / hosts. In addition to each bat
 Service / donor who wants to register requires approval from the client.
+
+# Glossary of Terms
+* "Forum" - an area where girls can discuss between them and raise issues related to their daily lives. There will be several forums
+For example "evening entertainment".
+* "Different users": When registering for each registrant there are different privileges, such as when registering as a service girl
+You are granted permissions to the forum or the nightlife area, these privileges will not be given to contributors.
+
