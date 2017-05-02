@@ -53,6 +53,7 @@ You are granted permissions to the forum or the nightlife area, these privileges
 
 # Use Cases
 **Table of players and stakeholders and their goals**
+
 |      | **Object name**  | **Targets**       
 | ----- | ------------ | ------------------------------ | 
 |1| Daughter of service | The connection between a service girl and another service daughter, and between a service girl and a donor / host. |
