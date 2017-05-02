@@ -51,3 +51,12 @@ For example "evening entertainment".
 * "Different users": When registering for each registrant there are different privileges, such as when registering as a service girl
 You are granted permissions to the forum or the nightlife area, these privileges will not be given to contributors.
 
+# Use Cases
+**Table of players and stakeholders and their goals**
+|      | **Object name**  | **Targets**       
+| ----- | ------------ | ------------------------------ | 
+|1| Daughter of service | The connection between a service girl and another service daughter, and between a service girl and a donor / host. |
+|2| Volunteer | Volunteer Full viewing and editing permissions | 
+|3| Donates | The possibility of hosting on Shabbat and contributing to the organization of a mother's property or voluntary assistance | 
+|4| Webmaster | Monitoring the registration of girls and donors, and maintaining the application. | 
+|5| Product developers. | Product development for the customer | 
