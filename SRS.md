@@ -18,3 +18,28 @@
 |3| 1.2  | 2.5.17 | .... |
 |4| 1.3 | 2.5.17  | ... |
 
+## Introduction
+A web application that will help build the service in Israel. The purpose of the application is to connect and connect girls
+Service from all over the country and create a collaborative environment in which the girls will be able to raise issues related to everyday life
+Interaction between girls who speak different languages ​​and shared entertainment. The app is designed to be a chat forum
+In which the girls will be able to get to know and interact with them on various subjects.
+In addition, the application will link the service's employees with donors and hosts. Donors can donate money or equipment,
+And the hosts will be able to host Shabbat meals or holiday eves. In addition we will make sure to connect the app to the various services offered by the company such as Facebook, Instagram and more.
+
+## Scope
+A system that will be built as web application will be built. The system will be typed in the languagescript language using the angular2 directory.
+In the initial stage we will make sure to make a registration system through the Firebase system. We made sure to update the organization in advance that they would have to provide their database, towards the end of the work if we could make the change for them.
+The applet will build in a packet so that there are four main topics:
+* Shabbat service
+* Items for delivery
+* night life
+* Current messages (Chat system)
+
+The system will include 3 main users:
+* Volunteer - A user with the right to create a message on the relevant subjects, including the option to edit and delete the message.
+* Service Bat - A user with different privileges, who will only have some options to join and create their own.
+* Contributor - partial permissions ie only the subjects relevant to it.
+There are additional extensions that are not central: such as the current messages from the organization's coordinator will be displayed to anyone who enters the site.
+There is a need on the part of the client that the application be reliable and have information security, that is, the information about the service girls
+Will be confidential. On the other hand, there will be information relevant to both sides, both for building the service and for donors / hosts. In addition to each bat
+Service / donor who wants to register requires approval from the client.
