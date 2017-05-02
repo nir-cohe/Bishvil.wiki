@@ -39,6 +39,7 @@ The system will include 3 main users:
 * Volunteer - A user with the right to create a message on the relevant subjects, including the option to edit and delete the message.
 * Service Bat - A user with different privileges, who will only have some options to join and create their own.
 * Contributor - partial permissions ie only the subjects relevant to it.
+
 There are additional extensions that are not central: such as the current messages from the organization's coordinator will be displayed to anyone who enters the site.
 There is a need on the part of the client that the application be reliable and have information security, that is, the information about the service girls
 Will be confidential. On the other hand, there will be information relevant to both sides, both for building the service and for donors / hosts. In addition to each bat
