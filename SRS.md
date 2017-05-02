@@ -52,7 +52,7 @@ For example "evening entertainment".
 You are granted permissions to the forum or the nightlife area, these privileges will not be given to contributors.
 
 # Use Cases
-**Table of players and stakeholders and their goals**
+* **Table of players and stakeholders and their goals**
 
 |      | **Object name**  | **Targets**       
 | ----- | ------------ | ------------------------------ | 
@@ -61,3 +61,28 @@ You are granted permissions to the forum or the nightlife area, these privileges
 |3| Donates | The possibility of hosting on Shabbat and contributing to the organization of a mother's property or voluntary assistance | 
 |4| Webmaster | Monitoring the registration of girls and donors, and maintaining the application. | 
 |5| Product developers. | Product development for the customer | 
+
+* **UML**
+
+* **Usage scenarios**
+**The main scenario that links all parts of the application is posting in the application forum**
+
+|      | **Object name**  | **Targets**       
+| ----- | ------------ | ------------------------------ | 
+|1| leading actor | A service girl / volunteer |
+|2| Purpose | A service girl wants to raise a topic or question for all the different girls. | 
+|3| Scope and level | User Forum System. | 
+|4| Stakeholders and interests | The various service girls may respond or become interested in anything related to them. | 
+|5| Description. | A service girl will be allowed to post messages in the forum and become an active member of the chat | 
+|6| Trigger. | A service girl will be allowed to post messages in the forum and become an active member of the chat | 
+|7| Description. | A service girl will be allowed to post messages in the forum and become an active member of the chat | 
+|8| Description. | Direct connection between the various service girls and the creation of a cooperative and social area for them | 
+|9| Prerequisites. | Service girl will need to register and get approval because she is really part of the organization | 
+|10| Successful termination conditions. | The service girl received a response to her question and / or found a company that identified with her. | 
+|11| Termination failure conditions. | A service girl did not receive a response from the forum. | 
+|12| A major success scenario. | ** The system displays a main screen with messages going through the forum. ** The service enters the forum that deals with its area of ​​interest. ** The service sends messages and watches messages from its members. ** The service finds a new company or responds to a problem it had. | 
+|13| Extensions (Errors). | Creating different forums in the forum, saving the information that passes through each forum, and trying to bridge the gap Language gaps between service girls. | 
+|14| Alternative scenarios | There will be chat, one area for messaging and messages between different service girls | 
+
+
+
