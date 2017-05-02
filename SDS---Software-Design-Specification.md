@@ -19,11 +19,14 @@ Diagrams attached to this document for providing explanation of our plugin desig
 
 ## UML Diagrams
 
-### Deployment Diagrams
+### Deployment Diagrams:
 <img src="https://github.com/Nir-Cohen/Bishvil/blob/master/depDiag.png">
 
-### Pages/ Components Diagram 
+### Pages/ Components Diagram:
 <img src="https://github.com/Nir-Cohen/Bishvil/blob/master/pageDiag.png">
+
+### Permission Table:
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/permission%20table.png">
 
 
 ## Persistence
