@@ -29,8 +29,12 @@ The application help to the girls in many issues (communication, night culture, 
 
 | * | Type | Date| In Process / Done | 
 |---| ----- | -------- | ----------- | 
-|1 | Development  |  We do not know the development and work environment. The language is new to us.   |    0.3     |
-
+|1 | Meeting with Bishvil Manager| 10.3.17   |   Done     |
+|2 | Requirements| 20.3.17  |   Done    |
+|3 | Finish the SRS| 10.3.17   |   Done     |
+|4 | Prototype | 1.4.17   |   Done     |
+|5 | ZFR| 10.4.17   |   Done     |
+|6 | Meeting with Bishvil Manager| 15.5.17   |   In Process     |
 
 
 ### Risk Management
