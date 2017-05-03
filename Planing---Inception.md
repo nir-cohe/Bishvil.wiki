@@ -42,7 +42,7 @@ The application help to the girls in many issues (communication, night culture, 
 ## **1. Use-Case**
 <img src="https://github.com/Nir-Cohen/Bishvil/blob/master/usecase.png">
 ## **2.state diagram**
-<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/stateDiagramBishvil.pdf">
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/stateDiagramBishvil.png">
 
 
 ### Process
