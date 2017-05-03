@@ -38,16 +38,22 @@ If you wish to create an invitation to host, there is a button called Add, which
 
 ***Delivery of items***
 
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/item_small.png">
+
 The purpose of the page is to exchange products, you as a user can announce that you are interested in the product or to post an ad that you want to advertise a particular product,
 Also, once you confirm that you are interested in the product, you will send a message to the product manager so that you can contact us
 [An image]
 
 ***Night Life***
 
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/night_small.png">
+
 As a user you can also improve your social life! This page offers you the possibility to advertise where you are going out this evening or where you will spend your vacation and get to know more friends. The use of the page is easy. You must enter a form where your personal details and details will be published.
 This page will only appear to service girls so as not to hurt their private personalities
 
 ***Chat-Messages:***
+
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/chat_small.png">
 
 As a user we have created chat for you. On our chat page you will see the option to add a few people to a particular chat or to chat with all the users. You can share experiences or requests between you and thus increase the connection.
 
