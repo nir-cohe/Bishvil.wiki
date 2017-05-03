@@ -18,8 +18,11 @@ Our team includes five students, four of whom come from Jerusalem and one from t
 Our group is divided into two sides:
 
 1. Nir and Roi mainly specialize in server side programming: C++,C,Java,SQL
+<br/>
 2. Netanel, Tal and Eddie mainly specialize in client side programming HTML5, CSS, JavaScript
+<br/>
 3. All of us know to use the next operations systems Linux,Windows.
+<br/>
 4.Quality Development - Developing appropriate app, that will work, be easy to use and have perfect design.
 <br/>
 5.Responsibility - Every member of the group needs to feel responsible for the success of the project. Any task would be finished until the deadline, as part of scheduling.
