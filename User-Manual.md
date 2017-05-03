@@ -42,12 +42,11 @@ This page will only appear to service girls so as not to hurt their private pers
 As a user we have created chat for you. On our chat page you will see the option to add a few people to a particular chat or to chat with all the users. You can share experiences or requests between you and thus increase the connection.
 
 # Private profile
-
-[An image is not available yet]
+Each user regardless of the type of permissions has a personal profile page, the user must enter the relevant information to it, during the planning we will make sure to give other users the ability to view the relevant details of that user
 
 Logout:
 Pressing on 'Logout' will move the user to the Login page, and the user will be need to login in the next entrance.
 
-Technical Support and Bugs
+## Technical Support and Bugs
 
-For any problem and technical support you can contact us with the contact details at the following page: Team Page.
+For any problem and technical support you can contact us with the contact details at the following page: [Team Page](https://github.com/Nir-Cohen/Bishvil/wiki/Team)
