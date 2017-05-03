@@ -25,17 +25,6 @@ The application help to the girls in many issues (communication, night culture, 
 
 
 
-### Progress
-
-| * | Type | Date| In Process / Done | 
-|---| ----- | -------- | ----------- | 
-|1 | Meeting with Bishvil Manager| 10.3.17   |   Done     |
-|2 | Requirements| 20.3.17  |   Done    |
-|3 | Finish the SRS| 10.3.17   |   Done     |
-|4 | Prototype | 1.4.17   |   Done     |
-|5 | ZFR| 10.4.17   |   Done     |
-|6 | Meeting with Bishvil Manager| 15.5.17   |   In Process     |
-
 
 ### Risk Management
 
@@ -78,5 +67,17 @@ Upload after the meeting with Bishvil organization.
 - We plan to share our project in GitHub and work synchronized with that tool.
 - The code will be written in a predefined format which was agreed by team members.
 
+
+
+### Progress
+
+| * | Type | Date| In Process / Done | 
+|---| ----- | -------- | ----------- | 
+|1 | Meeting with Bishvil Manager| 10.3.17   |   Done     |
+|2 | Requirements| 20.3.17  |   Done    |
+|3 | Finish the SRS| 10.3.17   |   Done     |
+|4 | Prototype | 1.4.17   |   Done     |
+|5 | ZFR| 10.4.17   |   Done     |
+|6 | Meeting with Bishvil Manager| 15.5.17   |   In Process     |
 
 
