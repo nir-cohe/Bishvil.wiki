@@ -62,8 +62,8 @@ You are granted permissions to the forum or the nightlife area, these privileges
 |4| Webmaster | Monitoring the registration of girls and donors, and maintaining the application. | 
 |5| Product developers. | Product development for the customer | 
 
-* **UML**
-
+* **Use Cases**
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/usecase.png">
 * **Usage scenarios**
 
 **The main scenario that links all parts of the application is posting in the application forum**
