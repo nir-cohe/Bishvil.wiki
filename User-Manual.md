@@ -59,6 +59,8 @@ As a user we have created chat for you. On our chat page you will see the option
 
 ***Private profile***
 
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/profile.png">
+
 Each user regardless of the type of permissions has a personal profile page, the user must enter the relevant information to it, during the planning we will make sure to give other users the ability to view the relevant details of that user
 
 ***Logout:***
