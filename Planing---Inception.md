@@ -25,7 +25,7 @@ The application help to the girls in many issues (communication, night culture, 
 
 ### Risk Management
 
-| * | Risk  | Severity | Probability | Weight (s * p) | Risk prevention | Response |
+| * | Risk's Type | Risk | Probability | Severity | Weight (s * p) | Risk prevention |
 |---| ----- | -------- | ----------- | --------------- |--------- |   --------- |    
 |1| Times  |  4   |    0.8     | 3.2 | In this project, time is a very significant factor We have only a single semester to complete the project without Option to extend.| We will make a division of time and division of tasks among the team members so that we reduce the chances of failure Punctuality. In addition, we will review the development process throughout the project.|
 |2| Change Requirements client | 2  | 0.7  | 1.4 |The client wants a general application but is not exactly aware of why He wants the app to contain and so can be created a lot New requirements and changes in project time  | We will try in a meeting with the customer to understand as much as possible the properties he wants That the app will contain and we will help it to think by presenting our ideas if the client wishes to add Things that we can not add (within the timeframe) we will update him that we can not meet this requirement.  | 
