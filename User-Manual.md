@@ -21,14 +21,16 @@ In order to register you must log in to the site and click the Register Now butt
 
 The user has the ability to use the "Forgot Password" function when clicking on the button. Each user on the site will receive a message to his mailbox that has the data restored. Of course we made sure everything was encrypted in a database so that it would not get the password it had but a code.
 
-* PICTURE NEEEDED * 
-
 
 ***After login***
+
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/homesm.jpg">
 
 After connecting, you can see that the home page is composed of 4 main functions and a cube in which messages will appear on behalf of the organization's management.
 
 ***Hosting on Shabbat***
+
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/host_small.png">
 
 The function is divided into two sections. When you click on the button from the home-page, a page will be opened that shows the options for you. In other words, Any message that appears is actually an invitation to Shabbat,
 If you wish to create an invitation to host, there is a button called Add, which allows you to fill out a form
