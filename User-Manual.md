@@ -1,13 +1,13 @@
-## User Manual
-# About the App
+# User Manual
+## About the App
 
 'Bishvil' application was created in order to provide a solution to the service girls in Israel, under the "Bishvil" organization, the main purpose of the application is to meet the needs of the girls and the organization. The project has categories of topics that divide between the management, donors, volunteers and service girls.
 
-# How to use? 
+## How to use? 
 
 The application was built in the form of Web application, so there is no need to make special installations in order to use the product. The product is also suitable for use on the personal computer, tablets and smart cell phones
 
-## Lets go and start!
+# Lets go and start!
 **In this section, we'll talk about how to use the registration system, the login system, and the various rubrics offered by the system**
 
 ***Sign up & Sign in:***
