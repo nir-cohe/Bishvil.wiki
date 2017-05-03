@@ -41,7 +41,7 @@ The application help to the girls in many issues (communication, night culture, 
 **Basic Architecture**
 ## **1. Use-Case**
 <img src="https://github.com/Nir-Cohen/Bishvil/blob/master/usecase.png">
-## **1. State Diagram**
+## 2. State Diagram
 <img src="https://github.com/Nir-Cohen/Bishvil/blob/master/stateDiagramBishvil.png">
 
 
