@@ -23,6 +23,16 @@ The application help to the girls in many issues (communication, night culture, 
 [AngularFire](https://github.com/angular/angularfire2)<br/>
 [FireBase](https://firebase.google.com/)
 
+
+
+### Progress
+
+| * | Type | Date| In Process / Done | 
+|---| ----- | -------- | ----------- | 
+|1 | Development  |  We do not know the development and work environment. The language is new to us.   |    0.3     |
+
+
+
 ### Risk Management
 
 | * | Risk's Type | Risk | Probability | Severity | Weight (s * p) | Risk prevention |
