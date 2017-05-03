@@ -39,8 +39,9 @@ The application help to the girls in many issues (communication, night culture, 
 |10 | Development  |  Lack of knowledge in software that we fail to develop the functions  |    0.1     | 4 | 0.4 |We will learn the language well. We will watch many videos that teach it. We will read a lot of materials and consult with experts such as the academic staff of the course.|
 
 **Basic Architecture**
-
+## **1. Use-Case**
 <img src="https://github.com/Nir-Cohen/Bishvil/blob/master/usecase.png">
+## **2.state diagram**
 
 ### Process
 In this project, our team are planing to build a mini social-network web application for the lone girls.
