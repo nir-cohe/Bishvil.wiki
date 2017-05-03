@@ -38,7 +38,7 @@ The application help to the girls in many issues (communication, night culture, 
 |9 | Development |  We do not know the development and work environment. The language is new to us.   |    0.6     | 5 | 3 | We will sit with the customer and explain that changing the requirements may lead to the application falling and that the requirements will be final and planned to the ground.|
 |10 | Development  |  Lack of knowledge in software that we fail to develop the functions  |    0.1     | 4 | 0.4 |We will learn the language well. We will watch many videos that teach it. We will read a lot of materials and consult with experts such as the academic staff of the course.|
 
-### [Risk Management - PDF Hebrew](https://drive.google.com/open?id=0Bz3B_qTopobVTXE1MXJaamRwQTQ)
+**Basic Architecture**
 
 <img src="https://github.com/Nir-Cohen/Bishvil/blob/master/usecase.png">
 
