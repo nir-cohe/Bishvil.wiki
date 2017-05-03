@@ -27,7 +27,7 @@ The application help to the girls in many issues (communication, night culture, 
 
 | * | Risk's Type | Risk | Probability | Severity | Weight (s * p) | Risk prevention |
 |---| ----- | -------- | ----------- | --------------- |--------- |   --------- |    
-|1| Development  |  4   |    0.3     | 1.2 | We do not know the development and work environment. The language is new to us.| We will learn the language on the Internet, watch videos and consult with experts in order to get ready for the project and get to know the development environment.|
+|1| Development  |  We do not know the development and work environment. The language is new to us.   |    0.3     | 1.2 | 4 | We will learn the language on the Internet, watch videos and consult with experts in order to get ready for the project and get to know the development environment.|
 |2| Development | 2  | 0.7  | 1.4 |The application doesn't handle with the load.  | We will understand from the client before starting work the number of potential users and the number of entries he thinks the application will have.  | 
 |3| professionalism The staff | 5 | 0.9  | 4.5 | This is the first time we are dealing with a fine project Such size and our experience is relatively low in the field We are aware that a number of difficulties will arise during the project | We will have to learn hard and work together and be assisted by professional and experienced people.  |
 |3|project's budgeted resources are not enough. | 5 | 0.2  | 1 | There may be a situation where we need an additional budget, for example, for a graphic artist or designer. | We will have to learn hard and work together and do the expensive things ourselves. |
