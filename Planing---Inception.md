@@ -40,6 +40,8 @@ The application help to the girls in many issues (communication, night culture, 
 
 ### [Risk Management - PDF Hebrew](https://drive.google.com/open?id=0Bz3B_qTopobVTXE1MXJaamRwQTQ)
 
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/usecase.png">
+
 ### Process
 In this project, our team are planing to build a mini social-network web application for the lone girls.
 The application help to the girls in many issues (communication, night culture, accessories donation).
