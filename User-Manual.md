@@ -14,6 +14,10 @@ The application was built in the form of Web application, so there is no need to
 
 In order to register you must log in to the site and click the Register Now button. This option is given to any user with a valid email address. There is a possibility to connect through Facebook and via Google. The user will need permission from the organization's management to view the data.
 
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/homesm.jpg">
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/login_small.jpeg">
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/regi_small.jpg">
+
 ***Forgot Password:***
 
 The user has the ability to use the "Forgot Password" function when clicking on the button. Each user on the site will receive a message to his mailbox that has the data restored. Of course we made sure everything was encrypted in a database so that it would not get the password it had but a code.
