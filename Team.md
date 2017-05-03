@@ -40,12 +40,16 @@ Please post suggestions and bug report as issues.
 <br/>
 <br/>
 
-Team Communication
-
+## Team Communication
+<br/>
 Nir Cohen - nircohen911@gmail.com
+<br/>
 Eddie Lavian‎‏‏ - eddielavian1@gmail.com
+<br/>
 Netanel Morali - NETANELM54@gmail.com
+<br/>
 Roi Shani- Royshani12@gmail.com
+<br/>
 Tal Yehoshua - Talyeh3@gmail.com
 
 >Copyright (c) 2017 Roy Shani, Nir Cohen, Tal Yehushoua, Netanel Morli, Eddie Lavian
