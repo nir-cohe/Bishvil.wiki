@@ -18,7 +18,6 @@ In order to register you must log in to the site and click the Register Now butt
 <img src="https://github.com/Nir-Cohen/Bishvil/blob/master/login_small.jpg">
 <img src="https://github.com/Nir-Cohen/Bishvil/blob/master/regi_small.jpg">
 
-
 ***Forgot Password:***
 
 The user has the ability to use the "Forgot Password" function when clicking on the button. Each user on the site will receive a message to his mailbox that has the data restored. Of course we made sure everything was encrypted in a database so that it would not get the password it had but a code.
