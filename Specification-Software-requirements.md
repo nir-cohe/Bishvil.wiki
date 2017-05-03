@@ -64,6 +64,7 @@ You are granted permissions to the forum or the nightlife area, these privileges
 
 * **Use Cases**
 <img src="https://github.com/Nir-Cohen/Bishvil/blob/master/usecase.png">
+
 * **Usage scenarios**
 
 **The main scenario that links all parts of the application is posting in the application forum**
