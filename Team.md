@@ -17,10 +17,12 @@ Our team includes five students, four of whom come from Jerusalem and one from t
 
 Our group is divided into two sides:
 
-0. Nir and Roi mainly specialize in server side programming: C++,C,Java,SQL
-0. Netanel, Tal and Eddie mainly specialize in client side programming HTML5, CSS, JavaScript
-0. All of us know to use the next operations systems Linux,Windows
-
+1. Nir and Roi mainly specialize in server side programming: C++,C,Java,SQL
+2. Netanel, Tal and Eddie mainly specialize in client side programming HTML5, CSS, JavaScript
+3. All of us know to use the next operations systems Linux,Windows
+4.Quality Development - Developing appropriate app, that will work, be easy to use and have perfect design.
+5.Responsibility - Every member of the group needs to feel responsible for the success of the project. Any task would be finished until the deadline, as part of scheduling.
+6.Listening and Support- Every member of the group needs to listen to each other, to be tolerant and to keep on open minded. Every member of the group will support and help the other members to reach the project's goal.
 ## Our Client
 
 [Bishvil](http://bishvil.org/he/) -Social Organization
@@ -37,6 +39,14 @@ Please post suggestions and bug report as issues.
 
 <br/>
 <br/>
+
+Team Communication
+
+Nir Cohen - nircohen911@gmail.com
+Eddie Lavian‎‏‏ - eddielavian1@gmail.com
+Netanel Morali - NETANELM54@gmail.com
+Roi Shani- Royshani12@gmail.com
+Tal Yehoshua - Talyeh3@gmail.com
 
 >Copyright (c) 2017 Roy Shani, Nir Cohen, Tal Yehushoua, Netanel Morli, Eddie Lavian
 
