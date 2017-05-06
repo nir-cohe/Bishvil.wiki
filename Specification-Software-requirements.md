@@ -13,8 +13,8 @@
 
 |      | **Version**  | **Date** | **Information** |         
 | ----- | ------------ | ------------------------------ | ------------------------------------ | 
-|1||*| 1.0 | 1.4.17 | Starting version |
-  |*|1.0.1| 5.4.17 | Login and Registeration work |
+|1| 1.0 | 1.4.17 | Starting version |
+|2| 1.0.1| 5.4.17 | Login and Registeration work |
 |3| 1.1| 8.4.17 | 4 Components: Hosting Shabat, Items Delivery, Night Life, General Chat |
 |2| 1.1 | 2.5.17 | Prototype |
 |3| 1.2  | 2.5.17 | .... |
