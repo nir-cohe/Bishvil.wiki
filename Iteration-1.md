@@ -6,3 +6,8 @@
 * To complete Massages - massages between the app users. 
 
 ## Team Roles
+
+Our team is dynamic and we usually working together on the different issues.
+
+## Task Managment
+
