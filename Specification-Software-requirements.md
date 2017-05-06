@@ -16,9 +16,10 @@
 |1| 1.0 | 1.4.17 | Starting version |
 |2| 1.0.1| 5.4.17 | Login and Registeration work |
 |3| 1.1| 8.4.17 | 4 Components: Hosting Shabat, Items Delivery, Night Life, General Chat |
-|2| 1.1 | 2.5.17 | Prototype |
-|3| 1.2  | 2.5.17 | .... |
-|4| 1.3 | 2.5.17  | ... |
+|4| 1.1.1 | 10.4.14| General Chat work |
+|5| 1.2 | 2.5.17 | Prototype |
+|6| 1.3  | 2.5.17 | .... |
+|7| 1.4 | 2.5.17  | ... |
 
 ## Introduction
 A web application that will help build the service in Israel. The purpose of the application is to connect and connect girls
