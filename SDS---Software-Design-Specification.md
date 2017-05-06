@@ -13,7 +13,10 @@ Diagrams attached to this document for providing explanation of our plugin desig
 |2| Register and login system | Registration system in a database (currently firebase) in order for all user details to be registered in a protected location. | Critical |
 |3| Chat  | Service girls will be able to correspond to each other in a room that we set up to give solutions to each other | Critical |
 |4| Information Station | An area on the main page where management notices will appear  | Low|
-|5| Security and secret information| All the information and the details about the girls have to be private | Critical| 
+|5| Security and secret information| All the information and the details about the girls have to be private | Critical|
+|6| Permissions | Just the managers of the application will have permission to delete items, and will be responsible for the content | Critical |
+|7| Users profiles | Each user will have a profile with picture and some details that the other users will be able to see| avarage |
+|8| Update details | The users will be able to update their personal details and items that published by them | avarage |
 
 [Risk Management](https://github.com/Nir-Cohen/Bishvil/wiki/Planing)
 
