@@ -13,13 +13,21 @@
 
 |      | **Version**  | **Date** | **Information** |         
 | ----- | ------------ | ------------------------------ | ------------------------------------ | 
-|1| 1.0 | 1.4.17 | Starting version |
-|2| 1.0.1| 5.4.17 | Login and Registeration work |
-|3| 1.1| 8.4.17 | 4 Components: Hosting Shabat, Items Delivery, Night Life, General Chat |
-|4| 1.1.1 | 10.4.14| General Chat work |
-|5| 1.2 | 2.5.17 | Prototype |
-|6| 1.3  | 2.5.17 | .... |
-|7| 1.4 | 2.5.17  | ... |
+|1| 1.0.0 | 8.3.17 | Starting version |
+|2| 1.0.1| 10.3.17 | Login and Registeration work |
+|3| 1.1.0| 14.4.17 | 4 Components: Hosting Shabat, Items Delivery, Night Life, General Chat |
+|4| 1.1.1 | 16.4.17| General Chat work |
+|5| 1.1.2 | 24.4.17 | Add hosting, Add item, Night Life - Done! |
+|6| 1.1.3 | 26.3.17 | Prototype |
+|7| 1.2.0  | 10.4.17 | Permissions - Admin can delete and cut old items |
+|8| 1.3.0 | 15.4.17  | Messages - Admin can publish massages at the main page |
+|9| 1.3.1 | 18.4.17 | Massages - Users can send massages to other users|
+|10| 1.3.2 | 20.4.17 | Massages - Done! |
+|11| 1.4.0 | 22.4.17 | Profiles - can add picture |
+|12| 1.4.1 | 23.4.17 | Profiles - can update details |
+|13| 1.4.2 | 27.4.17| Users Profiles - New Component|
+|14| 1.4.3 | 3.5.17 | Users Profiles - Done! |
+ 
 
 ## Introduction
 A web application that will help build the service in Israel. The purpose of the application is to connect and connect girls
