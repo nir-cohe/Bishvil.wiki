@@ -10,9 +10,10 @@ Diagrams attached to this document for providing explanation of our plugin desig
 |      | **Capability**  | **Capability Description** | **Risk Level** |         
 | ----- | ------------ | ------------------------------ | ------------------------------------ | 
 |1| Add new requests| All types of users (contributor, service provider, administrator) can open requests from the four main types decided in the initial development | Critical |
-|2| register and login system | Registration system in a database (currently firebase) in order for all user details to be registered in a protected location. | Critical |
+|2| Register and login system | Registration system in a database (currently firebase) in order for all user details to be registered in a protected location. | Critical |
 |3| Chat  | Service girls will be able to correspond to each other in a room that we set up to give solutions to each other | Critical |
 |4| Information Station | An area on the main page where management notices will appear  | Low|
+|5| Security and secret information| All the information and the details about the girls have to be private | Critical| 
 
 [Risk Management](https://github.com/Nir-Cohen/Bishvil/wiki/Planing)
 
