@@ -20,5 +20,3 @@ to be update with the relevant documents and diagrams
 ## Retrospective
 
 ## Process, Methods & Tools
-
-## Next Iteration (iteration 4) Planning
