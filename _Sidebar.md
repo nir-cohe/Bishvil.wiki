@@ -1,6 +1,6 @@
-* Home [[Home]]
-* Team Page [[Team]]
+* [[Home]]
+* [[Team]]
 * Planning
     * [[Planing Inception]]
-    * [[Teams]]
-    * [[Meetings]]
+    * [[Specification Software requirements]]
+    * [[SDS Software Design Specification]]
