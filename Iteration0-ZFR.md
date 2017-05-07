@@ -56,17 +56,18 @@ In our group, you are invited to look at our team page and see that we are all e
 All the options a user can do in an app, we divided it by user types: a manager (volunteer), a user (service girl) and a guest(donor)
 
 1. As a guest I can log-in into the system
-1. As a guest I can add items for delivery and open 'Host Shabat' event.
-3. As a user I can create profile.
-2. As a user I can add night event.
-3. As a user I can open chat room and send message in the chat.
-4. As a user I can commit to events (Night events and Shabat).
-5. As a user I can delete my own posts (events and items).
-6. As a user I can view other profiles.
-7. As a user I can read general messages.
-8.
-9.
-10.
+2. As a guest I can add items for delivery and open 'Host Shabat' event.
+3. As a user I can create and edit my profile.
+4. As a user I can add night event.
+5. As a user I can open chat room and send message in the chat.
+6. As a user I can join to events (Night events and Shabat).
+7. As a user I can ask for items.
+8. As a user I can delete my own posts (events and items).
+9. As a user I can view other profiles.
+10. As a user I can read general messages.
+11. As a user I can send private messages.
+12. As a manager I can delete any event or item.
+13. As a manager I can add and delete general messages.
 
 Notes: Anything a guest can do, can be do by a user and anything a user can do, can be do by a manager.
 
