@@ -49,9 +49,9 @@ In our group, you are invited to look at our team page and see that we are all e
 3. Netanel and Eddie doing the register by google feature
 
 # Task Management
-* [Product backlog](https://github.com/Nir-Cohen/Bishvil/issues?utf8=%E2%9C%93&q=label%3ABacklog%20is%3AOpen%20)
-* [Project Borad](https://github.com/Nir-Cohen/Bishvil/projects/1)
-* [Open issues]()
+* [All open](https://github.com/Nir-Cohen/Bishvil/issues)
+* [Bug report](https://github.com/Nir-Cohen/Bishvil/labels/bug)
+* [Help Needed](https://github.com/Nir-Cohen/Bishvil/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22)
 
 # User Stories  
 All the options a user can do in an app, we divided it by user types: a manager (volunteer), a user (service girl) and a guest(donor)
