@@ -74,11 +74,11 @@ In our group, you are invited to look at our team page and see that we are all e
 # Iteration 3:
 
 * Forgot password
-* 
-*
-*
-*
-*
+* Finish the relevant documents
+* Editing the design if there is time left
+* Add additional languages
+* Volume and storage testing at Firebase
+* Completion of information in the forms we created at the beginning of the project
 
 # Iteration 4:
 In the next iteration we will do Testing to the software
@@ -87,9 +87,7 @@ In the next iteration we will do Testing to the software
 
 In this document we wrote the expectations that help us to be on time.
 
-[Iteration 1](https://github.com/Nir-Cohen/Bishvil/wiki/Iteration-1)
-
-# Next Iter1-MVP-XXX Planning
+# [Next Iter1-MVP-XXX Planning](https://github.com/Nir-Cohen/Bishvil/wiki/Iteration-1)
 In the next iteration we will Finish the app screens and add the Functionality of:
 * Update team page
 * Developer manual
