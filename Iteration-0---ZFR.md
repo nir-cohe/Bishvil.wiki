@@ -1,11 +1,11 @@
-#  **Zero Feature Release**
-***
+#  **Iteration 0 - Zero Feature Release**
+
 * Prototype
 * Set Iterations and Dates
 * Set goals
 * Set expectations
 
-***
+
 ## Prototype 
 You can use the user guide that we wrote and be impressed by the app
 
@@ -33,18 +33,70 @@ The document include list of user stories that sorted by the requirements.
 We divided our missions to sprints sections.
 
 [Main Task Managment](https://github.com/Nir-Cohen/Bishvil/projects/2) Our Work-space to see all the tasks with them status like tasks that are ready.
-***
+
+Our missons for this step are:
+* Install box messages
+* Update user permissions
+* enable register by google
+* Preliminary documentation
+* Planning the first round using the Scram method
+
+# Team Roles
+In our group, you are invited to look at our team page and see that we are all experienced in the same languages ​​and skills, so this time we decided to divide the work as follows:
+1. Tal doing box messages
+2. Roy update the permissions
+3. Netanel and Eddie doing the register by google feature
+
+# Task Management
+
+# Iteration1
+
+* Update team page
+* Developer manual
+* rewrite user manual
+* Update inception page
+* Update README
+* Update SRS
+* Update ZFR
+
+# Iteration 2
+
+* More deatails about the item publisher
+* Add item photo
+* Add hosting
+* Add "status" to add message button
+* Add component group chat
+* Profile photo
+* Update profile
+* Private message
+* Login with facebook
+
+# Iteration 3:
+
+* Forgot password
+* 
+*
+*
+*
+*
+
+# Iteration 4:
+In the next iteration we will do Testing to the software
 
 # expectations
 
 In this document we wrote the expectations that help us to be on time.
 
-# Planning to iteration 1 
-##   Minimum Viable Product
-
 [Iteration 1](https://github.com/Nir-Cohen/Bishvil/wiki/Iteration-1)
 
-In iteration 1 we set up the goals:
-* To complete USERS PROFILES page. 
-* To complete CHAT page. 
-* To complete ITEMS page. 
+# Next Iter1-MVP-XXX Planning
+In the next iteration we will Finish the app screens and add the Functionality of:
+* Update team page
+* Developer manual
+* rewrite user manual
+* Update inception page
+* Update README
+* Update SRS
+* Update ZFR
+
+
