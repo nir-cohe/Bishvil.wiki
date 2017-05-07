@@ -53,7 +53,7 @@ In our group, you are invited to look at our team page and see that we are all e
 * [Open issues]()
 
 # User Stories  
-**All the options a user can do in an app, we divided it by user types. A manager, a volunteer, a donor and a service girl**
+**All the options a user can do in an app, we divided it by user types: a manager (volunteer), a user (service girl) and a guest(donor) **
 
 ***As Admin***
 
