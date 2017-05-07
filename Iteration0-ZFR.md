@@ -49,6 +49,7 @@ In our group, you are invited to look at our team page and see that we are all e
 3. Netanel and Eddie doing the register by google feature
 
 # Task Management
+* [Task Management Board](https://github.com/Nir-Cohen/Bishvil/projects/2)
 * [All open](https://github.com/Nir-Cohen/Bishvil/issues)
 * [Bug report](https://github.com/Nir-Cohen/Bishvil/labels/bug)
 * [Help Needed](https://github.com/Nir-Cohen/Bishvil/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22)
