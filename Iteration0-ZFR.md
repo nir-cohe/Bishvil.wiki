@@ -106,11 +106,15 @@ Notes: Anything a guest can do, can be do by a user and anything a user can do, 
 # Iteration 4:
 In the next iteration we will do Testing to the software
 
-# expectations
+# Meeting Summaries
 
-In this document we wrote the expectations that help us to be on time.
+[Shared document](https://docs.google.com/document/d/11m6pbU3j5iXqceUTMOGpa3r-tGvpbReFax_ePz2_hKY/edit)
+In this document, the organization wrote and update the expectations that he wont us to be done.
 
-# [Next Iter1-MVP-XXX Planning](https://github.com/Nir-Cohen/Bishvil/wiki/Iteration-1)
+[Meeting 2 Summary](https://drive.google.com/open?id=0Bz3B_qTopobVUGFaU1huLThRY1U)
+In this document, the organization wrote the last meting summary.
+
+# [Next Iter1-MVP Planning](https://github.com/Nir-Cohen/Bishvil/wiki/Iteration-1)
 In the next iteration we will Finish the app screens and add the Functionality of:
 * Update team page
 * Developer manual
