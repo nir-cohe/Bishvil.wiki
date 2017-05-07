@@ -53,20 +53,22 @@ In our group, you are invited to look at our team page and see that we are all e
 * [Open issues]()
 
 # User Stories  
-** All the options a user can do in an app, we divided it by user types: a manager (volunteer), a user (service girl) and a guest(donor) **
+All the options a user can do in an app, we divided it by user types: a manager (volunteer), a user (service girl) and a guest(donor)
 
-***As Admin***
-
-1.
-2.
-3.
-4.
-5.
-6.
-7.
+1. As a guest I can log-in into the system
+1. As a guest I can add items for delivery and open 'Host Shabat' event.
+3. As a user I can create profile.
+2. As a user I can add night event.
+3. As a user I can open chat room and send message in the chat.
+4. As a user I can commit to events (Night events and Shabat).
+5. As a user I can delete my own posts (events and items).
+6. As a user I can view other profiles.
+7. As a user I can read general messages.
 8.
 9.
 10.
+
+Notes: Anything a guest can do, can be do by a user and anything a user can do, can be do by a manager.
 
 
 # Iteration1
