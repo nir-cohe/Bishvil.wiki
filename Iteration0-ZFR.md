@@ -10,6 +10,7 @@
 You can use the user guide that we wrote and be impressed by the app
 
 * [User Manual](https://github.com/Nir-Cohen/Bishvil/wiki/User-Manual)
+* [Developer Manual](https://github.com/Nir-Cohen/Bishvil/wiki/Developer-Manual)
 * [prototype](https://test-f29de.firebaseapp.com/login)
 
 ***
