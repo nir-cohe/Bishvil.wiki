@@ -48,6 +48,26 @@ In our group, you are invited to look at our team page and see that we are all e
 3. Netanel and Eddie doing the register by google feature
 
 # Task Management
+* [Product backlog](https://github.com/Nir-Cohen/Bishvil/issues?utf8=%E2%9C%93&q=label%3ABacklog%20is%3AOpen%20)
+* [Project Borad](https://github.com/Nir-Cohen/Bishvil/projects/1)
+* [Open issues]()
+
+# User Stories  
+**All the options a user can do in an app, we divided it by user types. A manager, a volunteer, a donor and a service girl**
+
+***As Admin***
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+
 
 # Iteration1
 
