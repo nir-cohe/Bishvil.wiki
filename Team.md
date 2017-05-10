@@ -17,7 +17,7 @@ Our team includes five students, four of whom come from Jerusalem and one from t
 
 Our group is divided into two sides:
 
-1. Nir and Roi mainly specialize in server side programming: C++,C,Java,SQL
+1. Nir and Roy mainly specialize in server side programming: C++,C,Java,SQL
 2. Netanel, Tal and Eddie mainly specialize in client side programming HTML5, CSS, JavaScript
 3. All of us know to use the next operations systems Linux,Windows.
 4. Quality Development - Developing appropriate app, that will work, be easy to use and have perfect design.
@@ -49,7 +49,7 @@ Eddie Lavian‎‏‏ - eddielavian1@gmail.com
 <br/>
 Netanel Morali - NETANELM54@gmail.com
 <br/>
-Roi Shani- Royshani12@gmail.com
+Roy Shani- Roysha1@gmail.com
 <br/>
 Tal Yehoshua - Talyeh3@gmail.com
 <br/>
