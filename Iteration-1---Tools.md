@@ -40,12 +40,28 @@ links:
 
 [Developer Manual](https://github.com/Nir-Cohen/Bishvil/wiki/Developer-Manual)
 
+## Retrospective
+Our system is in the prototype stage and you can sign up with a Gmail account and a random email account. No registration confirmation is currently required. An open user for testing is:
+User: test@gmail.com
+Password: 123456
+
 ## Meeting Summaries
 After a meeting with the girls who manage the organization, we received feedback from them that the project is progressing in the right way and they are satisfied, we make sure to update them once a few days about changes and content development that are carried out in the application
 
 ## Retrospective
+We have added and improved functions that contained bugs. In addition, we have added new components and the application has a broader meaning than the past.
+We renovated documents that lacked information and detailed what was happening behind the scenes.
 
 ## Process, Methods & Tools
+The course of work was divided as follows:
+* Rewriting the documents to improve the user and developer experience.
+* Prototype testing in order to give the management of the organization an impression
+* Upload chat system
+* Redesigning some of the content
+
+Methods and tools:
+* In order to enable registration we have made use of firebase
+* We also installed new plugins in order to get more powerful ng2-dropdown functionality
 
 ## Next Iteration (iteration 2) Planning
 In the next iteration, the following functionality will be finished:
