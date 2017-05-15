@@ -63,6 +63,10 @@ Methods and tools:
 * In order to enable registration we have made use of firebase
 * We also installed new plugins in order to get more powerful ng2-dropdown functionality
 
+## Iteration Conclusions
+Conclusions Iteration 1:
+We have set several tasks for ourselves and have been able to meet them as a team. You can follow our system of tasks and see that all the tasks have been completed successfully. The document details all the changes made in the application. For more questions, please contact our team page.
+
 ## Next Iteration (iteration 2) Planning
 In the next iteration, the following functionality will be finished:
 * As admin, send broadcast message
