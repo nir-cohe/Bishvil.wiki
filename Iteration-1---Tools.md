@@ -41,6 +41,7 @@ links:
 [Developer Manual](https://github.com/Nir-Cohen/Bishvil/wiki/Developer-Manual)
 
 ## Meeting Summaries
+After a meeting with the girls who manage the organization, we received feedback from them that the project is progressing in the right way and they are satisfied, we make sure to update them once a few days about changes and content development that are carried out in the application
 
 ## Retrospective
 
