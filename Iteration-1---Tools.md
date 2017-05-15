@@ -31,8 +31,14 @@ Writing documents - Nir Cohen Netanel Morli
 ## Task Managment
 link to [Main Task Managment](https://github.com/Nir-Cohen/Bishvil/projects/2) - Our Work-space to see all the tasks with them status like tasks that are ready.
 
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/Task_Managment.jpg"> 
+
 ## Documentation
-to be update with the relevant documents and diagrams
+links:
+ 
+[User Manual](https://github.com/Nir-Cohen/Bishvil/wiki/User-Manual)
+
+[Developer Manual](https://github.com/Nir-Cohen/Bishvil/wiki/Developer-Manual)
 
 ## Meeting Summaries
 
