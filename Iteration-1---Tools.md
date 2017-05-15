@@ -48,3 +48,9 @@ After a meeting with the girls who manage the organization, we received feedback
 ## Process, Methods & Tools
 
 ## Next Iteration (iteration 2) Planning
+In the next iteration, the following functionality will be finished:
+*As admin, send broadcast message
+*Add Item photo
+*Add Profile photo
+*Add Hosted list
+
