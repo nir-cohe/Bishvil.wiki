@@ -79,6 +79,8 @@ Upload after the meeting with Bishvil organization.
 |3 | Finish the SRS| 10.3.17   |   Done     |
 |4 | Prototype | 1.4.17   |   Done     |
 |5 | ZFR| 10.4.17   |   Done     |
-|6 | Meeting with Bishvil Manager| 15.5.17   |   In Process     |
-
-
+|6 | Iteration1 | 2.5.17   |   Done     |
+|7 | Meeting with Bishvil Manager| 15.5.17   |   Done     |
+|8 | Iteration2 | 1.6.17   |   Done     |
+|9 | Meeting with Bishvil Manager| 11.6.17   |  In progress     |
+|10 | Meeting with Bishvil Manager| 15.6.17   |  In progress     |
