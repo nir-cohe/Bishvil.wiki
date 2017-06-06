@@ -52,3 +52,10 @@ I will attach a main picture which shows the change in design
 ***Add permissions to the private user and site administrator*** - We have added a management interface to the private user and to the administrator user. In order to save work for the management team, we created a Pannel that enables them to change the nature of the users.
 *
 ## Next Iteration (iteration 3) Planning
+
+* Forgot password
+* Finish the relevant documents
+* Editing the design if there is time left
+* Add additional languages
+* Volume and storage testing at Firebase
+* Completion of information in the forms we created at the beginning of the project
