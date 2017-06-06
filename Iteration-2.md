@@ -50,6 +50,9 @@ I will attach a main picture which shows the change in design
 
 ***
 ***Add permissions to the private user and site administrator*** - We have added a management interface to the private user and to the administrator user. In order to save work for the management team, we created a Pannel that enables them to change the nature of the users.
+
+***Methods & Tools*** - We've implemented several installs for extensions: "ng2-dropdown" , "ng2-autocomplete"
+You can get more information within developer documentation
 *
 ## Next Iteration (iteration 3) Planning
 
