@@ -40,6 +40,7 @@ The application help to the girls in many issues (communication, night culture, 
 |8 | Technology |  A complicated user interface to use.   |    0.2     | 4 | 0.8 |We will discuss the interface on the interface and try to match it to the client's needs.|
 |9 | Development |  We do not know the development and work environment. The language is new to us.   |    0.6     | 5 | 3 | We will sit with the customer and explain that changing the requirements may lead to the application falling and that the requirements will be final and planned to the ground.|
 |10 | Development  |  Lack of knowledge in software that we fail to develop the functions  |    0.1     | 4 | 0.4 |We will learn the language well. We will watch many videos that teach it. We will read a lot of materials and consult with experts such as the academic staff of the course.|
+|11 | Development  | During the registration process, a confirmation email will be sent to the webmaster so that he will choose who he needs to approve  |    0.8     | 4 | 3.2 | We hope to find content about this problem online if we do not refer to the staff of the course that guides us.|
 
 **Basic Architecture**
 ## **1. Use-Case**
