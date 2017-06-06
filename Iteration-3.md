@@ -51,4 +51,4 @@ in progress
 *
 ## Next Iteration (iteration 4 Planning
 
-last iteration, checking the app :+1: :) :1st_place_medal: 
+last iteration, checking the app :+1:  :1st_place_medal: 
