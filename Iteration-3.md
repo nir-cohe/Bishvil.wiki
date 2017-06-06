@@ -39,7 +39,7 @@ During the iteration we developed new material and updated the existing material
 On 11.6 we were invited by the bishvil team to an evening of service understandings. Before the evening we will contact them and talk about the existing product. By then the product will be in final stages and ready for delivery. We will try to implement a convenient interface for management so that the application will help them with their needs. Beyond that in our conversations with them they are satisfied with the product
 
 ## Process, Methods & Tools
-***Forgot Password*** -
+***Forgot Password*** - When a user forgets his password we have made a possibility that he can recover
 ***
 ***Add additional languages*** - In progress trying to use some google API
 ***
