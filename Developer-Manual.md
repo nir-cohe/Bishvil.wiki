@@ -14,6 +14,13 @@ The application consists mainly of Angular2 so to run the code you need to under
 * CSS
 * Database (firebase system)
 
+In order to get all the options the site offers the developer must install the following plugins:
+* ng2-bootstrap-modal
+* ng2-auto-complete
+* ng2-dropdown
+* angularfire2
+* ng2-datepicker
+
 ## Compilation
 The system was designed to be a Web application, so the developer does not need to install any additional plug-in to the computer beyond the encoding software and the Internet browser.
 In order to run the code after making a clone, you must make sure that all the necessary directories are installed for angular2. For more information, please contact one of the team members. After all the plugins are installed, run cmd on the ng serve command, and now just check the changes at http://localhost:4200
