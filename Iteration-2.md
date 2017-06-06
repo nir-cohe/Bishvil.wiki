@@ -46,6 +46,7 @@ We talk regularly with the management team "bishvil" so they receive updates on 
 ***Change Site View*** - In order to create unique applications, we created our own unique design - we did not use existing designs throughout the Internet, and then we adapted the design to fit any system, ie web appliaction, the design is still in development and we will try to finish it in the next iteration.
 I will attach a main picture which shows the change in design
 <img src="https://github.com/Nir-Cohen/Bishvil/blob/master/newDesign.png">
+<img src="https://github.com/Nir-Cohen/Bishvil/blob/master/Chatnewdesign.png">
 
 ***
 ***Add permissions to the private user and site administrator*** - We have added a management interface to the private user and to the administrator user. In order to save work for the management team, we created a Pannel that enables them to change the nature of the users.
