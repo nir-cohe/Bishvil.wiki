@@ -51,4 +51,4 @@ in progress
 *
 ## Next Iteration (iteration 4 Planning
 
-last iteration, checking the app :+1:  :1st_place_medal: 
+we will try to pass the project web application to apk application, checking the app with testing. :+1:  :1st_place_medal: 
