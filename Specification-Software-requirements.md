@@ -27,7 +27,13 @@
 |12| 1.4.1 | 23.4.17 | Profiles - can update details |
 |13| 1.4.2 | 27.4.17| Users Profiles - New Component|
 |14| 1.4.3 | 3.5.17 | Users Profiles - Done! |
- 
+|15| 1.4.3 | 10.5.17 | Admin panel - Done! |
+|16| 1.5.0 | 20.5.17 | Chats groups - Done |
+|17| 1.5.1 | 1.6.17 | Languages support - Done |
+|18| 1.5.2 | 4.6.17| New Design |
+|19| 1.5.3 | 10.6.17 | Testing systems |
+|20| 1.5.3 | 20.6.17 | Finish! |
+    
 
 ## Introduction
 A web application that will help build the service in Israel. The purpose of the application is to connect and connect girls
