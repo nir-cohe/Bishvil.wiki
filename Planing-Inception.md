@@ -82,7 +82,7 @@ Upload after the meeting with Bishvil organization.
 |6 | Iteration1 | 2.5.17   |   Done     |
 |7 | Meeting with Bishvil Manager| 15.5.17   |   Done     |
 |8 | Iteration2 | 1.6.17   |   Done     |
-|9 | Meeting with Bishvil Manager| 11.6.17   |  In progress     |
-|10 | Iteration 3 | 15.6.17   |  In progress     |
-|11 | Iteration 4 | 15.6.17   |  In progress     |
-|12 | Final Project | 20.6.17   |  In progress     |
+|9 | Meeting with Bishvil Manager| 11.6.17   |  Done     |
+|10 | Iteration 3 | 15.6.17   |  Done     |
+|11 | Testing System | 15.6.17-20.6.17   |  Done     |
+|12 | Final Project | 20.6.17   |  Done     |
